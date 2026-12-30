@@ -1,15 +1,205 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>softly | Papelaria Digital</title>
+.capa-produto span {
+  font-family: 'Capriola', sans-serif;
+  font-size: 34px;
+  color: var(--branco);
+  text-align: center;
+}
+
+.info-produto h3 {
+  font-family: 'Capriola', sans-serif;
+  font-size: 28px;
+  line-height: 1.3;
+  margin-bottom: 15px;
+  color: var(--texto-branco);
+}
+
+.info-produto p {
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: var(--texto-branco);
+}
+
+/* SOBRE */
+
+.sobre {
+  padding: 80px 8%;
+  background: var(--amarelo);
+  text-align: center;
+}
+
+.sobre .titulo-secao {
+  color: var(--texto-amarelo);
+}
+
+.sobre p {
+  max-width: 620px;
+  margin: auto;
+  font-size: 17px;
+  line-height: 1.9;
+  font-weight: 700;
+  color: var(--texto-amarelo);
+}
+
+/* TEXTOS JUSTIFICADOS */
+
+.inicio p,
+.info-produto p,
+.sobre p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* RODAPÉ */
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  background: var(--lilas);
+  color: var(--texto-lilas);
+}
+
+.logo-rodape {
+  font-family: 'Capriola', sans-serif;
+  color: var(--rosa);
+  font-size: 25px;
+  -webkit-text-stroke: 0.5px var(--rosa);
+  margin-bottom: 8px;
+}
+
+footer p {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--texto-lilas);
+}
+
+/* CELULAR */
+
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    gap: 22px;
+  }
+
+  .inicio {
+    min-height: 450px;
+    padding: 65px 7%;
+  }
+
+  .inicio p {
+    font-size: 16px;
+  }
+
+  .destaques {
+    grid-template-columns: 1fr;
+    padding: 35px 7%;
+  }
+
+  .produto {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .capa-produto,
+  .capa-produto img {
+    min-height: 250px;
+  }
+
+  .info-produto {
+    text-align: center;
+    padding: 10px;
+  }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>softly</h1>
-    <p>Sua rotina, agora mais leve.</p>
-    <p>Papelaria digital para organizar, planejar e aproveitar seus dias.</p>
+<header>
+  <a href="#inicio" class="logo">softly</a>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#sobre">Sobre</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="inicio" id="inicio">
+  <div class="conteudo-inicio">
+    <span class="etiqueta">PAPELARIA DIGITAL</span>
+
+    <h1>Sua rotina mais leve, do seu jeito.</h1>
+
+    <p>
+      Planners digitais para organizar compromissos,
+      acompanhar seus planos e transformar sua rotina
+      em uma experiência mais prática e leve.
+    </p>
+
+    <a href="#produtos" class="botao">
+      Conheça nossos produtos
+    </a>
+  </div>
+</section>
+
+<section class="destaques">
+  <div class="destaque">Um novo ano</div>
+  <div class="destaque">Novas ideias</div>
+  <div class="destaque">Novos planos</div>
+</section>
+
+<section class="produtos" id="produtos">
+  <h2 class="titulo-secao">Nossos produtos</h2>
+
+  <p class="descricao-secao">
+    Pequenos detalhes para deixar seus dias mais especiais.
+  </p>
+
+  <div class="produto">
+    <div class="capa-produto">
+      <!-- Quando tiver a imagem, substitua o texto abaixo por:
+      <img src="imagem-planner.png" alt="Capa do Planner 2027">
+      -->
+      <span>Planner<br>2027</span>
+    </div>
+
+    <div class="info-produto">
+      <h3>Planner 2027</h3>
+
+      <p>
+        Tenha seus compromissos, tarefas e planos em um só lugar.
+        Com o Planner 2027, fica mais fácil organizar sua rotina,
+        acompanhar suas metas e aproveitar melhor cada dia.
+      </p>
+
+      <a href="#sobre" class="botao">Conheça o planner</a>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <h2 class="titulo-secao">Bem-vindo à softly!</h2>
+
+  <p>
+    Torne seu planejamento leve com materiais que facilitam sua rotina e demonstram sua personalidade.
+    A softly acompanha você em cada novo capítulo.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo-rodape">softly</div>
+  <p>Materiais digitais que tornam sua rotina mais leve.</p>
+</footer>
 
 </body>
 </html>
