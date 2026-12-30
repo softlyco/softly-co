@@ -262,7 +262,7 @@ nav a:hover {
 }
 
 .sobre .titulo-secao {
-  color: var(--texto-amarelo);
+  color: #B5A94A;
 }
 
 .sobre p {
@@ -271,7 +271,7 @@ nav a:hover {
   font-size: 17px;
   line-height: 1.9;
   font-weight: 700;
-  color: var(--texto-amarelo);
+  color: #B5A94A;
 }
 
 /* TEXTOS JUSTIFICADOS */
@@ -281,6 +281,50 @@ nav a:hover {
 .sobre p {
   text-align: justify;
   text-justify: inter-word;
+}
+
+/* CONTATOS */
+
+.contatos {
+  padding: 80px 8%;
+  background: #F8D5E3;
+  text-align: center;
+  color: var(--texto-rosa);
+}
+
+.contatos .titulo-secao {
+  color: #E94D91;
+}
+
+.descricao-contatos {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.8;
+  margin: 0 auto 30px;
+}
+
+.links-contato {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.link-contato {
+  display: inline-block;
+  padding: 15px 27px;
+  border-radius: 30px;
+  background: var(--rosa);
+  color: white;
+  text-decoration: none;
+  font-weight: 800;
+  transition: 0.2s;
+}
+
+.link-contato:hover {
+  transform: translateY(-4px);
+  background: #D83D80;
 }
 
 /* RODAPÉ */
@@ -359,6 +403,7 @@ footer p {
     <a href="#inicio">Início</a>
     <a href="#produtos">Produtos</a>
     <a href="#sobre">Sobre</a>
+    <a href="#contatos">Contatos</a>
   </nav>
 </header>
 
@@ -416,7 +461,6 @@ footer p {
     </div>
   </div>
 </section>
-
 <section class="sobre" id="sobre">
   <h2 class="titulo-secao">Bem-vindo à softly!</h2>
 
@@ -424,6 +468,32 @@ footer p {
     Torne seu planejamento leve com materiais que facilitam sua rotina e demonstram sua personalidade.
     A softly acompanha você em cada novo capítulo.
   </p>
+</section>
+
+<section class="contatos" id="contatos">
+  <h2 class="titulo-secao">Entre em contato!</h2>
+
+  <p class="descricao-contatos">
+    Quer conversar com a softly? Estamos por aqui!
+  </p>
+
+  <div class="links-contato">
+    <a
+      href="https://www.instagram.com/softly.planner/"
+      class="link-contato"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Instagram
+    </a>
+
+    <a
+      href="mailto:softly.co.br@gmail.com"
+      class="link-contato"
+    >
+      E-mail
+    </a>
+  </div>
 </section>
 
 </main>
